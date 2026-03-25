@@ -19,6 +19,8 @@ public class User {
     private String userPassword;
     @Column (name = "active")
     private int active;
+    @Column (name = "avatar_url", length = 500)
+    private String avatarUrl;
 
     @OneToOne (cascade = CascadeType.ALL)
     @JoinColumn (name = "user_details_id")
@@ -74,5 +76,13 @@ public class User {
 
 	public void setRole(UserRole role) {
 		this.role = role;
+	}
+
+	public String getAvatarUrl() {
+		return avatarUrl;
+	}
+
+	public void setAvatarUrl(String avatarUrl) {
+		this.avatarUrl = avatarUrl;
 	}
 }

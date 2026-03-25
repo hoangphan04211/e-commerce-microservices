@@ -29,6 +29,14 @@ public class Product {
     @JsonIgnore
     private List<Item> items;
 
+    public Long getProductId() {
+        return productId;
+    }
+
+    public void setProductId(Long productId) {
+        this.productId = productId;
+    }
+
     public Long getId() {
         return id;
     }

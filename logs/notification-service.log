@@ -1,0 +1,53 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.18)
+
+2026-03-25 17:04:05.409  INFO 13016 --- [           main] c.r.n.NotificationServiceApplication     : Starting NotificationServiceApplication v0.0.1-SNAPSHOT using Java 21.0.9 on DESKTOP-VH509M4 with PID 13016 (D:\PhanVanHoang_CDWeb2\FileBaiTap\e-commerce-microservices\notification-service\target\notification-service-0.0.1-SNAPSHOT.jar started by DELL in D:\PhanVanHoang_CDWeb2\FileBaiTap\e-commerce-microservices)
+2026-03-25 17:04:05.420  INFO 13016 --- [           main] c.r.n.NotificationServiceApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-03-25 17:04:20.394  INFO 13016 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-25 17:04:22.565  INFO 13016 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2089 ms. Found 1 JPA repository interfaces.
+2026-03-25 17:04:34.241  INFO 13016 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=cec39bf2-31f4-37d5-bf19-6d7d1cc429d7
+2026-03-25 17:04:44.637  INFO 13016 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8815 (http)
+2026-03-25 17:04:45.265  INFO 13016 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-25 17:04:45.265  INFO 13016 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-03-25 17:04:46.914  INFO 13016 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-25 17:04:46.914  INFO 13016 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 40033 ms
+2026-03-25 17:05:02.662  INFO 13016 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-25 17:05:04.092  INFO 13016 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-03-25 17:05:08.010  INFO 13016 --- [           main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-03-25 17:05:11.419  INFO 13016 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-25 17:05:17.728  INFO 13016 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-25 17:05:18.318  INFO 13016 --- [           main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL55Dialect
+2026-03-25 17:05:31.142  INFO 13016 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-03-25 17:05:31.176  INFO 13016 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-25 17:05:41.928  WARN 13016 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-25 17:05:53.015  INFO 13016 --- [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-03-25 17:05:54.900  WARN 13016 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-03-25 17:05:55.530  INFO 13016 --- [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-03-25 17:05:57.865  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-03-25 17:05:57.964  INFO 13016 --- [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-25 17:05:58.380  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-03-25 17:05:58.381  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-03-25 17:05:58.381  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-03-25 17:05:58.382  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-03-25 17:05:58.382  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-03-25 17:05:58.382  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-03-25 17:05:58.382  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-03-25 17:06:12.810  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-03-25 17:06:12.831  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-03-25 17:06:13.118  INFO 13016 --- [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-03-25 17:06:13.144  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1774433173139 with initial instances count: 5
+2026-03-25 17:06:13.162  INFO 13016 --- [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application NOTIFICATION-SERVICE with eureka with status UP
+2026-03-25 17:06:14.960  INFO 13016 --- [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1774433174960, current=UP, previous=STARTING]
+2026-03-25 17:06:15.144  INFO 13016 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/host.docker.internal:notification-service:8815: registering service...
+2026-03-25 17:06:17.425  INFO 13016 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8815 (http) with context path ''
+2026-03-25 17:06:17.428  INFO 13016 --- [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8815
+2026-03-25 17:06:17.473  INFO 13016 --- [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_NOTIFICATION-SERVICE/host.docker.internal:notification-service:8815 - registration status: 204
+2026-03-25 17:06:17.696  INFO 13016 --- [           main] c.r.n.NotificationServiceApplication     : Started NotificationServiceApplication in 140.113 seconds (JVM running for 152.058)
+2026-03-25 17:10:58.400  INFO 13016 --- [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-03-25 17:15:58.418  INFO 13016 --- [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration

@@ -1,0 +1,105 @@
+
+> ecommerce-admin-web@0.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v8.0.2[39m  [2mready in [0m[1m899[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m4:45:39 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/assets/scss/style.scss[22m
+[2m4:56:25 PM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m4:56:25 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m4:57:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx[22m
+[2m4:57:10 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33maxios[32m[39m
+[2m4:57:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/AppHeader.jsx[22m
+[2m4:57:32 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../services/authService" from "src/components/AppHeader.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/AppHeader.jsx[39m:13:24
+[33m  2  |  import { CContainer, CHeader, CHeaderBrand, CHeaderDivider, CHeaderNav, CHeaderToggler, CNavLink, CNavItem } from "@c...
+  3  |  import { cilMenu, cilBell, cilList, cilAccountLogout } from "@coreui/icons";
+  4  |  import authService from "../../services/authService";
+     |                           ^
+  5  |  import { useNavigate } from "react-router-dom";
+  6  |  var _jsxFileName = "D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/App...[39m
+      at TransformPluginContext._formatLog (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:30246:39)
+      at TransformPluginContext.error (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:30243:14)
+      at normalizeUrl (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:27531:18)
+      at async file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:27594:30
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:27562:4)
+      at async EnvironmentPluginContainer.transform (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:30035:14)
+      at async loadAndTransform (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:24164:26)
+      at async viteTransformMiddleware (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:24973:20)
+[2m4:57:32 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../../services/authService" from "src/components/AppHeader.jsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/AppHeader.jsx[39m:13:24
+[33m  2  |  import { CContainer, CHeader, CHeaderBrand, CHeaderDivider, CHeaderNav, CHeaderToggler, CNavLink, CNavItem } from "@c...
+  3  |  import { cilMenu, cilBell, cilList, cilAccountLogout } from "@coreui/icons";
+  4  |  import authService from "../../services/authService";
+     |                           ^
+  5  |  import { useNavigate } from "react-router-dom";
+  6  |  var _jsxFileName = "D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/App...[39m
+[2m4:57:32 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../../services/authService" from "src/components/AppHeader.jsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/AppHeader.jsx[39m:13:24
+[33m  2  |  import { CContainer, CHeader, CHeaderBrand, CHeaderDivider, CHeaderNav, CHeaderToggler, CNavLink, CNavItem } from "@c...
+  3  |  import { cilMenu, cilBell, cilList, cilAccountLogout } from "@coreui/icons";
+  4  |  import authService from "../../services/authService";
+     |                           ^
+  5  |  import { useNavigate } from "react-router-dom";
+  6  |  var _jsxFileName = "D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/App...[39m
+[2m4:57:32 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/AppHeader.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m4:58:27 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/layout/DefaultLayout.jsx[22m
+[2m4:58:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../../services/authService" from "src/components/AppHeader.jsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/AppHeader.jsx[39m:14:24
+[33m  2  |  import { CContainer, CHeader, CHeaderBrand, CHeaderDivider, CHeaderNav, CHeaderToggler, CNavLink, CNavItem, CButton }...
+  3  |  import { cilMenu, cilBell, cilList, cilAccountLogout } from "@coreui/icons";
+  4  |  import authService from "../../services/authService";
+     |                           ^
+  5  |  import { useNavigate } from "react-router-dom";
+  6  |  var _jsxFileName = "D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/App...[39m
+[2m4:58:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../../services/authService" from "src/components/AppHeader.jsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/AppHeader.jsx[39m:14:24
+[33m  2  |  import { CContainer, CHeader, CHeaderBrand, CHeaderDivider, CHeaderNav, CHeaderToggler, CNavLink, CNavItem, CButton }...
+  3  |  import { cilMenu, cilBell, cilList, cilAccountLogout } from "@coreui/icons";
+  4  |  import authService from "../../services/authService";
+     |                           ^
+  5  |  import { useNavigate } from "react-router-dom";
+  6  |  var _jsxFileName = "D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/App...[39m
+[2m4:58:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../../services/authService" from "src/components/AppHeader.jsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/AppHeader.jsx[39m:14:24
+[33m  2  |  import { CContainer, CHeader, CHeaderBrand, CHeaderDivider, CHeaderNav, CHeaderToggler, CNavLink, CNavItem, CButton }...
+  3  |  import { cilMenu, cilBell, cilList, cilAccountLogout } from "@coreui/icons";
+  4  |  import authService from "../../services/authService";
+     |                           ^
+  5  |  import { useNavigate } from "react-router-dom";
+  6  |  var _jsxFileName = "D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/App...[39m
+[2m4:58:27 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../../services/authService" from "src/components/AppHeader.jsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/AppHeader.jsx[39m:14:24
+[33m  2  |  import { CContainer, CHeader, CHeaderBrand, CHeaderDivider, CHeaderNav, CHeaderToggler, CNavLink, CNavItem, CButton }...
+  3  |  import { cilMenu, cilBell, cilList, cilAccountLogout } from "@coreui/icons";
+  4  |  import authService from "../../services/authService";
+     |                           ^
+  5  |  import { useNavigate } from "react-router-dom";
+  6  |  var _jsxFileName = "D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/src/components/App...[39m
+      at TransformPluginContext._formatLog (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:30246:39)
+      at TransformPluginContext.error (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:30243:14)
+      at normalizeUrl (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:27531:18)
+      at async file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:27594:30
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:27562:4)
+      at async EnvironmentPluginContainer.transform (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:30035:14)
+      at async loadAndTransform (file:///D:/PhanVanHoang_CDWeb2/FileBaiTap/e-commerce-microservices/ecommerce-admin-web/node_modules/vite/dist/node/chunks/node.js:24164:26)
+[2m4:58:27 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/layout/DefaultLayout.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m4:59:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/layout/DefaultLayout.jsx[22m
+[2m5:02:00 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /users?name=admin[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1139:18)
+    at afterConnectMultiple (node:net:1714:7)
+^C

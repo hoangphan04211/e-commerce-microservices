@@ -33,6 +33,12 @@ public class Product {
     @NotNull
     private int availability;
 
+    @Column (name = "stock_quantity")
+    private int stockQuantity;
+
+    @Column (name = "image_url", length = 500)
+    private String imageUrl;
+
 	public Product() {
 
 	}
@@ -83,5 +89,21 @@ public class Product {
 
 	public void setAvailability(int availability) {
 		this.availability = availability;
-	} 
+	}
+
+	public int getStockQuantity() {
+		return stockQuantity;
+	}
+
+	public void setStockQuantity(int stockQuantity) {
+		this.stockQuantity = stockQuantity;
+	}
+
+	public String getImageUrl() {
+		return imageUrl;
+	}
+
+	public void setImageUrl(String imageUrl) {
+		this.imageUrl = imageUrl;
+	}
 }
